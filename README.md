@@ -1,4 +1,4 @@
-# Campus Notice Board — Lab 10A
+# Campus Notice Board
 
 A full-stack notice board app built with React, Supabase, and deployed on Vercel.
 
